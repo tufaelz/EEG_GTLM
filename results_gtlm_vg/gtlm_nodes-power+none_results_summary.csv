@@ -1,0 +1,2 @@
+model,subj_auroc_mean,subj_auroc_std,subj_macro_f1_mean,subj_macro_f1_std,subj_precision_mean,subj_precision_std,subj_recall_mean,subj_recall_std,subj_accuracy_mean,subj_accuracy_std,win_auroc_mean,win_auroc_std
+GTLM [nodes-power+none],0.769,0.124,0.714,0.117,0.705,0.119,0.802,0.227,0.729,0.104,0.747,0.073

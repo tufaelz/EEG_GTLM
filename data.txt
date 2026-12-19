@@ -1,0 +1,3 @@
+Below are the links for the datasets used in the project:-
+1) MODMA : https://www.kaggle.com/datasets/manavrajpurohit/modma-dataset?select=EEG_128channels_resting_lanzhou_2015
+2) Mumtaz : https://figshare.com/articles/dataset/EEG_Data_New/4244171

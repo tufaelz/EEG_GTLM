@@ -1,0 +1,5 @@
+model,subj_auroc_mean,subj_auroc_std,subj_macro_f1_mean,subj_macro_f1_std,subj_precision_mean,subj_precision_std,subj_recall_mean,subj_recall_std,subj_accuracy_mean,subj_accuracy_std,win_auroc_mean,win_auroc_std
+LogReg [coh],0.868,0.136,0.781,0.113,0.768,0.134,0.876,0.092,0.789,0.105,0.83,0.122
+LogReg [icoh],0.786,0.137,0.646,0.168,0.637,0.12,0.889,0.137,0.679,0.134,0.734,0.123
+LogReg [spec-fine+icoh],0.929,0.054,0.826,0.099,0.821,0.121,0.887,0.157,0.833,0.095,0.856,0.063
+LogReg [spec-fine],0.945,0.052,0.83,0.087,0.818,0.124,0.889,0.137,0.833,0.086,0.872,0.054

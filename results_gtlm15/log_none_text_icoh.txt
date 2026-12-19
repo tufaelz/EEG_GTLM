@@ -1,0 +1,84 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+device: cuda | bias: none | text coupling: icoh | gamma: 0
+1582 windows, 54 subjects, 19 electrodes, bands ['delta', 'theta', 'alpha']
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   2%|▏         | 6/338 [00:00<00:05, 55.98it/s]Loading weights:   6%|▌         | 19/338 [00:00<00:03, 92.24it/s]Loading weights:   9%|▉         | 31/338 [00:00<00:03, 102.01it/s]Loading weights:  17%|█▋        | 59/338 [00:00<00:01, 150.12it/s]Loading weights:  22%|██▏       | 74/338 [00:00<00:01, 146.53it/s]Loading weights:  26%|██▋       | 89/338 [00:00<00:01, 146.73it/s]Loading weights:  31%|███       | 104/338 [00:00<00:01, 130.70it/s]Loading weights:  37%|███▋      | 125/338 [00:00<00:01, 152.41it/s]Loading weights:  42%|████▏     | 141/338 [00:01<00:01, 134.33it/s]Loading weights:  47%|████▋     | 159/338 [00:01<00:01, 145.43it/s]Loading weights:  52%|█████▏    | 175/338 [00:01<00:01, 108.49it/s]Loading weights:  57%|█████▋    | 191/338 [00:01<00:01, 119.30it/s]Loading weights:  61%|██████    | 205/338 [00:01<00:01, 113.73it/s]Loading weights:  68%|██████▊   | 231/338 [00:01<00:00, 147.46it/s]Loading weights:  73%|███████▎  | 248/338 [00:02<00:00, 97.06it/s] Loading weights:  77%|███████▋  | 261/338 [00:02<00:00, 99.58it/s]Loading weights:  81%|████████  | 274/338 [00:02<00:00, 105.74it/s]Loading weights:  85%|████████▍ | 287/338 [00:02<00:00, 110.25it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 140.59it/s]
+/work/npg5522/conda/envs/cse587/lib/python3.11/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+selftest: padding error 1.63e-01 | effect of bias 4.89e-01 | adjacency vs shuffled 1.66e-01
+  fold 0 epoch 1/3: train loss 0.689
+  fold 0 epoch 2/3: train loss 0.425
+  fold 0 epoch 3/3: train loss 0.270
+repeat 0 fold 0: subject AUROC 0.733 (326 test windows, 221s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 5325.44it/s]
+  fold 1 epoch 1/3: train loss 0.709
+  fold 1 epoch 2/3: train loss 0.401
+  fold 1 epoch 3/3: train loss 0.245
+repeat 0 fold 1: subject AUROC 0.767 (326 test windows, 212s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4391.98it/s]
+  fold 2 epoch 1/3: train loss 0.681
+  fold 2 epoch 2/3: train loss 0.416
+  fold 2 epoch 3/3: train loss 0.233
+repeat 0 fold 2: subject AUROC 0.733 (324 test windows, 214s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4604.14it/s]
+  fold 3 epoch 1/3: train loss 0.718
+  fold 3 epoch 2/3: train loss 0.422
+  fold 3 epoch 3/3: train loss 0.250
+repeat 0 fold 3: subject AUROC 0.967 (312 test windows, 216s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 26112.04it/s]
+  fold 4 epoch 1/3: train loss 0.685
+  fold 4 epoch 2/3: train loss 0.517
+  fold 4 epoch 3/3: train loss 0.367
+repeat 0 fold 4: subject AUROC 0.920 (294 test windows, 218s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4135.63it/s]
+  fold 5 epoch 1/3: train loss 0.714
+  fold 5 epoch 2/3: train loss 0.468
+  fold 5 epoch 3/3: train loss 0.247
+repeat 1 fold 0: subject AUROC 0.867 (321 test windows, 214s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4785.66it/s]
+  fold 6 epoch 1/3: train loss 0.687
+  fold 6 epoch 2/3: train loss 0.381
+  fold 6 epoch 3/3: train loss 0.253
+repeat 1 fold 1: subject AUROC 0.700 (329 test windows, 213s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4305.51it/s]
+  fold 7 epoch 1/3: train loss 0.706
+  fold 7 epoch 2/3: train loss 0.397
+  fold 7 epoch 3/3: train loss 0.176
+repeat 1 fold 2: subject AUROC 0.667 (323 test windows, 213s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4402.85it/s]
+  fold 8 epoch 1/3: train loss 0.749
+  fold 8 epoch 2/3: train loss 0.471
+  fold 8 epoch 3/3: train loss 0.283
+repeat 1 fold 3: subject AUROC 0.700 (323 test windows, 215s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 26857.53it/s]
+  fold 9 epoch 1/3: train loss 0.683
+  fold 9 epoch 2/3: train loss 0.451
+  fold 9 epoch 3/3: train loss 0.243
+repeat 1 fold 4: subject AUROC 0.880 (286 test windows, 224s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 3936.02it/s]
+  fold 10 epoch 1/3: train loss 0.702
+  fold 10 epoch 2/3: train loss 0.407
+  fold 10 epoch 3/3: train loss 0.207
+repeat 2 fold 0: subject AUROC 1.000 (328 test windows, 219s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 22791.10it/s]
+  fold 11 epoch 1/3: train loss 0.648
+  fold 11 epoch 2/3: train loss 0.362
+  fold 11 epoch 3/3: train loss 0.203
+repeat 2 fold 1: subject AUROC 0.767 (324 test windows, 219s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4120.44it/s]
+  fold 12 epoch 1/3: train loss 0.679
+  fold 12 epoch 2/3: train loss 0.434
+  fold 12 epoch 3/3: train loss 0.311
+repeat 2 fold 2: subject AUROC 0.800 (326 test windows, 213s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 24193.64it/s]
+  fold 13 epoch 1/3: train loss 0.697
+  fold 13 epoch 2/3: train loss 0.469
+  fold 13 epoch 3/3: train loss 0.284
+repeat 2 fold 3: subject AUROC 0.700 (306 test windows, 217s)
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 4203.38it/s]
+  fold 14 epoch 1/3: train loss 0.711
+  fold 14 epoch 2/3: train loss 0.466
+  fold 14 epoch 3/3: train loss 0.323
+repeat 2 fold 4: subject AUROC 0.920 (298 test windows, 216s)
+                          subj_auroc  subj_macro_f1 subj_precision    subj_recall  subj_accuracy      win_auroc
+model                                                                                                          
+GTLM [none+text-icoh]  0.808 ± 0.109  0.739 ± 0.128  0.724 ± 0.116  0.820 ± 0.199  0.748 ± 0.124  0.765 ± 0.072

@@ -1,0 +1,5 @@
+model,subj_auroc_mean,subj_auroc_std,subj_macro_f1_mean,subj_macro_f1_std,subj_precision_mean,subj_precision_std,subj_recall_mean,subj_recall_std,subj_accuracy_mean,subj_accuracy_std,win_auroc_mean,win_auroc_std
+DeepConvNet,0.875,0.088,0.67,0.096,0.632,0.072,0.987,0.052,0.702,0.076,0.851,0.084
+EEGNet,0.947,0.063,0.855,0.079,0.808,0.089,0.949,0.088,0.859,0.076,0.91,0.063
+ShallowConvNet,0.908,0.127,0.826,0.172,0.815,0.175,0.873,0.217,0.835,0.158,0.88,0.096
+StanfordResNet,0.888,0.105,0.746,0.141,0.753,0.138,0.829,0.189,0.761,0.126,0.861,0.094

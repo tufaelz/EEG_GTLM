@@ -1,0 +1,5 @@
+model,n_subjects,pooled_auroc_per_repeat,auroc_avg_pred,ci95_low,ci95_high,perm_p,p_bonferroni
+GTLM [nodes-power+none],54,0.747,0.765,0.622,0.885,0.0004,0.0016
+GTLM [nodes-vg+vg_js_shuffled],54,0.765,0.765,0.613,0.892,0.0004,0.0016
+GTLM [nodes-vg+none],54,0.73,0.738,0.596,0.869,0.0012,0.0048
+GTLM [nodes-vg+vg_js],54,0.726,0.731,0.575,0.854,0.0016,0.0064
