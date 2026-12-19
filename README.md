@@ -76,8 +76,6 @@ python pooled_eval.py --results_dir results_gtlm_vg
 python compare_models.py --dirs results_gtlm_vg --a "GTLM [nodes-vg+vg_js]" --b "GTLM [nodes-vg+none]"
 ```
 
-Check each script's `--help` for the full options. [run_gtlm_vg.sh](run_gtlm_vg.sh) has hard-coded cluster paths (`/work/npg5522/...`), so edit them before you run it elsewhere.
-
 ### Requirements
 
 Python with `numpy`, `pandas`, `scipy`, `scikit-learn`, `xgboost`, `torch`, `transformers`, `peft`, `mne`, `python-igraph`, `h5py`. A GPU is needed for GTLM training. `--debug_tiny` runs a tiny random model on CPU for testing.
